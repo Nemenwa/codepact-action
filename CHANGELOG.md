@@ -2,7 +2,11 @@
 
 ## [Unreleased]
 
-No unreleased changes.
+### Fixed
+
+- `code-collision` annotations now land on the colliding variant's line, one per
+  shared code, and name the variant on each side. Baselines that accepted a
+  collision of several codes must be regenerated.
 
 ## [0.2.0] - 2026-11-29
 
